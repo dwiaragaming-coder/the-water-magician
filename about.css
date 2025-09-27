@@ -1,0 +1,96 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+}
+
+/* body  
+background: #2A7B9B;
+background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+*/
+
+body {
+    background-color: black;
+    height: 100vh;
+}
+
+.CONTAINER-NAVBAR {
+    background-color: #2D2D2D;
+    width: 100%;
+    height: 100px;
+}
+
+.ul-NAVBAR {
+    display: flex;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.li-NAVBAR {
+    list-style-type: none;
+    padding: 20px;
+    margin: 6px;
+    font-size: 30px;
+    color: #E8E2E3;}
+
+.li-NAVBAR:hover {
+    background-color: #326370;
+    transition: .5s ease-in-out;
+    transition-delay: .2s;
+    border-radius: 8px; 
+    opacity: 80%;
+}
+
+.a-navbar {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+}
+
+.footer-h1 {
+    font-size: 50px;
+    color: white;
+}
+
+.contenpop {
+    width: 380px;
+    font-size: 15px;
+    position: relative;
+    top: 20px;
+    left: 10px;
+}
+
+.water {
+    width: 150%;
+    height: 70%;
+   
+}
+
+.div-abot {
+    position: relative;
+    top: -500px;
+    background-color: #07333B;  
+    height: 63%;
+    padding: 30px;
+    margin-left: 600px;
+    border-radius: 3.8%
+}
+
+.ryo-h1 {
+    font-size: 25.5px;
+    text-align:center;
+    color: #CFDEE1;
+    padding: 30px
+}
+
+.h2-ryu {
+    margin: -5px;
+    color: #CFDEE1;
+}
